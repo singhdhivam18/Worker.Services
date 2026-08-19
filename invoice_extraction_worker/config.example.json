@@ -1,0 +1,28 @@
+{
+  "rabbitmq": {
+    "host": "localhost",
+    "port": 5672,
+    "username": "",
+    "password": "",
+    "virtual_host": "/",
+    "queue": "invoice.raw",
+    "use_ssl": false
+  },
+  "azure_blob": {
+    "account_name": "",
+    "account_key": "",
+    "container": "invoices-ingestion",
+    "endpoint_suffix": "core.windows.net"
+  },
+  "ai_model": {
+    "mode": "mock",
+    "endpoint": "",
+    "api_key": "",
+    "timeout_seconds": 60
+  },
+  "worker": {
+    "poll_interval_seconds": 5,
+    "state_file": "data/extraction-state.json"
+  },
+  "logging": {"level": "INFO"}
+}

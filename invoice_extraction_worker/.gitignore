@@ -1,0 +1,6 @@
+config.json
+data/extraction-state.json
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/

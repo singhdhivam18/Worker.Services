@@ -1,0 +1,102 @@
+{
+  "0604e326cbacc4e6518dec302c9f3f77428cee3393eff41f86813d5ca6b24677": {
+    "blob_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/invoices/2026/08/19/b526ae9eda234f5592270fd32d1cafe7/TAX%20INV-4.pdf",
+    "correlation_id": "0f88e71a26db4b4ea93a2958d3331574",
+    "error": "AI_MODEL: extraction API request failed.",
+    "output_path": "extractions/2026/08/19/0f88e71a26db4b4ea93a2958d3331574.json",
+    "output_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/extractions/2026/08/19/0f88e71a26db4b4ea93a2958d3331574.json",
+    "status": "COMPLETED"
+  },
+  "0db1146791f8f7ca7885c2e4aa7a187bfd5311843d3e96558377aba1bb170b9c": {
+    "blob_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/invoices/2026/08/18/529d6892634f4a718f197efd9ef182cd/TAX%20INV-5.pdf",
+    "correlation_id": "196e1ddcbd2b46d09bf4efd368a42e7e",
+    "output_path": "extractions/2026/08/18/196e1ddcbd2b46d09bf4efd368a42e7e.json",
+    "output_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/extractions/2026/08/18/196e1ddcbd2b46d09bf4efd368a42e7e.json",
+    "status": "COMPLETED"
+  },
+  "1a112160bbd16fc37969f23daf5e7e3c24ec6ac5b0ae441301082de207150bd4": {
+    "blob_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/invoices/2026/08/18/e50ed9c03d444639bc7acd2d0eda6b1f/TAX%20INV-4.pdf",
+    "correlation_id": "b150a16402c94f7da9950d70a2641c09",
+    "output_path": "extractions/2026/08/18/b150a16402c94f7da9950d70a2641c09.json",
+    "output_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/extractions/2026/08/18/b150a16402c94f7da9950d70a2641c09.json",
+    "status": "COMPLETED"
+  },
+  "1a9de1acea59f863df97ec0d5942d034a10985deae88ea72102c4346552a153f": {
+    "blob_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/invoices/2026/08/18/6035c5ad82e143c7942dc0ac73ab61dc/TAX%20INV-2.pdf",
+    "correlation_id": "9f14f405a18e445ab8d1d2f761febbd9",
+    "output_path": "extractions/2026/08/18/9f14f405a18e445ab8d1d2f761febbd9.json",
+    "output_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/extractions/2026/08/18/9f14f405a18e445ab8d1d2f761febbd9.json",
+    "status": "COMPLETED"
+  },
+  "1d798ba31d1d91a1c90dfd5671e5ad24f90abe40500bbe49c9b18bb7833de2ae": {
+    "blob_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/invoices/2026/08/18/dfc20be7938c47e1921dcad812934cb3/TAX%20INV-5.pdf",
+    "correlation_id": "188d968b4b6f466d86e99379eb366b2b",
+    "output_path": "extractions/2026/08/18/188d968b4b6f466d86e99379eb366b2b.json",
+    "output_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/extractions/2026/08/18/188d968b4b6f466d86e99379eb366b2b.json",
+    "status": "COMPLETED"
+  },
+  "49f57e8bd08807495dfe135705b25319ce7e5626a4a569842bdd3f103e9e9e7b": {
+    "blob_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/invoices/2026/08/19/13471613eec946b6a427c835d4a32e18/TAX%20INV-3.pdf",
+    "correlation_id": "cc3f3dd3b82a4c29aaa74f9dd26bd1c7",
+    "output_path": "extractions/2026/08/19/cc3f3dd3b82a4c29aaa74f9dd26bd1c7.json",
+    "output_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/extractions/2026/08/19/cc3f3dd3b82a4c29aaa74f9dd26bd1c7.json",
+    "status": "COMPLETED"
+  },
+  "4df8ba561364d369772037973c490738053f8e6ed26e8dfb309bb42e6d775705": {
+    "blob_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/invoices/2026/08/17/e7dd08942e6b467db998269ab4bf52e8/TAX%20INV-4.pdf",
+    "correlation_id": "3f053461f8e644b9ac04ba1f0a0bea45",
+    "output_path": "extractions/2026/08/17/3f053461f8e644b9ac04ba1f0a0bea45.json",
+    "output_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/extractions/2026/08/17/3f053461f8e644b9ac04ba1f0a0bea45.json",
+    "status": "COMPLETED"
+  },
+  "53b2d02d93044ac90f23ab0fa46266550697330ce263ff671a5472a8d08da27b": {
+    "blob_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/invoices/2026/08/18/480c19fc97764209860a1e456f6c60e0/TAX%20INV-5.pdf",
+    "correlation_id": "71d9d1a43eb541e2aaa575082fe21e36",
+    "output_path": "extractions/2026/08/18/71d9d1a43eb541e2aaa575082fe21e36.json",
+    "output_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/extractions/2026/08/18/71d9d1a43eb541e2aaa575082fe21e36.json",
+    "status": "COMPLETED"
+  },
+  "5cac8895ce403e79de18f451880b803a51169a2fa22274962a7d4edd3504eb69": {
+    "blob_file_path": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/invoices/2026/08/15/465e723328854ae9a2b400b23079b758/TAX%20INV-1.pdf",
+    "correlation_id": "40856be85441484db73f3e6152b59927",
+    "error": "AI_MODEL: extraction API request failed.",
+    "output_path": "extractions/2026/08/17/40856be85441484db73f3e6152b59927.json",
+    "output_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/extractions/2026/08/17/40856be85441484db73f3e6152b59927.json",
+    "status": "COMPLETED"
+  },
+  "5dbb70ac1a15aa7e62a1034a94d3478030fc7fc998c7ec9763128ed9c6834e68": {
+    "blob_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/invoices/2026/08/18/9f5d5fb1554040148c82e9e60d669aac/TAX%20INV-4.pdf",
+    "correlation_id": "cf3a6cd73667490eaa24fb96002c5f75",
+    "output_path": "extractions/2026/08/18/cf3a6cd73667490eaa24fb96002c5f75.json",
+    "output_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/extractions/2026/08/18/cf3a6cd73667490eaa24fb96002c5f75.json",
+    "status": "COMPLETED"
+  },
+  "c586c0f24a7b89771079733cc06e3bbd49d27a951e038eca69d8d84e473397f9": {
+    "blob_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/invoices/2026/08/19/8a74381e09734d7d86099158e5ac34c5/TAX%20INV-5.pdf",
+    "correlation_id": "acd52202ba6d43889d796349327e4862",
+    "output_path": "extractions/2026/08/19/acd52202ba6d43889d796349327e4862.json",
+    "output_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/extractions/2026/08/19/acd52202ba6d43889d796349327e4862.json",
+    "status": "COMPLETED"
+  },
+  "d7e5999554a73e5dda01aa73addf4a3137b2e3b685bf40fefd079b93759d909a": {
+    "blob_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/invoices/2026/08/18/633c26b6e82040d0b8386635a5c38db0/TAX%20INV-2.pdf",
+    "correlation_id": "79a54c1be6294b68b0cc3da232cc87f7",
+    "output_path": "extractions/2026/08/18/79a54c1be6294b68b0cc3da232cc87f7.json",
+    "output_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/extractions/2026/08/18/79a54c1be6294b68b0cc3da232cc87f7.json",
+    "status": "COMPLETED"
+  },
+  "de08a8ac10301a9e1948fd45f7c415ba71ef9fb11ca66b90125d83f7a872ff56": {
+    "blob_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/invoices/2026/08/18/f7e43a7fc64d4be1b14d59a9548bd2bb/TAX%20INV-3.pdf",
+    "correlation_id": "b1525866ec114df8b6b2105ad8ee5f0a",
+    "output_path": "extractions/2026/08/18/b1525866ec114df8b6b2105ad8ee5f0a.json",
+    "output_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/extractions/2026/08/18/b1525866ec114df8b6b2105ad8ee5f0a.json",
+    "status": "COMPLETED"
+  },
+  "eef1daf58be8ce8ede3ad56e28792b2ae92572e41bf32a1834ff838a5b6469c1": {
+    "blob_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/invoices/2026/08/18/35d83ddb32344d28aca7ece5ba4ad726/TAX%20INV-2.pdf",
+    "correlation_id": "c6c60f4e9d224e748bc70052a1039334",
+    "output_path": "extractions/2026/08/18/c6c60f4e9d224e748bc70052a1039334.json",
+    "output_url": "https://atgoaistorage.blob.core.windows.net/invoices-ingestion/extractions/2026/08/18/c6c60f4e9d224e748bc70052a1039334.json",
+    "status": "COMPLETED"
+  }
+}

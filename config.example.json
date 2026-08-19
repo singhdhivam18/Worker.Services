@@ -1,0 +1,44 @@
+{
+  "mailbox": {
+    "host": "imap.gmail.com",
+    "username": "invoices@example.com",
+    "password": "",
+    "port": 993,
+    "folder": "INBOX",
+    "use_ssl": true,
+    "mark_seen_after_success": true
+  },
+  "azure_blob": {
+    "account_name": "",
+    "account_key": "",
+    "container": "invoices",
+    "endpoint_suffix": "core.windows.net"
+  },
+  "rabbitmq": {
+    "host": "localhost",
+    "username": "",
+    "password": "",
+    "port": 5672,
+    "virtual_host": "/",
+    "queue": "invoice.raw",
+    "use_ssl": false
+  },
+  "filtering": {
+    "allowed_sender_domains": ["example.com"],
+    "attachment_rules": [
+      {
+        "name": "pdf-invoice",
+        "minimum_size_bytes": 1,
+        "maximum_size_bytes": 10485760,
+        "allowed_mime_types": ["application/pdf"],
+        "allowed_extensions": [".pdf"],
+        "subject_keywords": ["invoice"]
+      }
+    ]
+  },
+  "worker": {
+    "poll_interval_seconds": 60,
+    "state_file": "data/ingestion-state.json"
+  },
+  "logging": {"level": "INFO"}
+}
